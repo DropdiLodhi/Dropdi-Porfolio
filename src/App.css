@@ -15,7 +15,18 @@
 .portfolio-app {
   max-width: 100%;
   margin: 0 auto;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
 }
 
 section {
@@ -31,7 +42,7 @@ section {
 }
 
 .section-title::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: -10px;
   left: 50%;
@@ -101,9 +112,9 @@ section {
   font-size: 1.8rem;
   font-weight: 700;
   background: linear-gradient(90deg, #667eea, #764ba2);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent; /* Keep the logo color as before */
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent; /* Keep the logo color as before */
   margin: 0;
 }
 
@@ -126,7 +137,6 @@ section {
 .nav-links a:hover {
   color: black; /* Black on hover */
   font-weight: 700;
-  
 }
 
 .nav-links a.active {
@@ -137,7 +147,7 @@ section {
 }
 
 .nav-links a::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: -5px;
   left: 0;
@@ -150,7 +160,7 @@ section {
 
 .nav-links a:hover::after,
 .nav-links a.active::after {
-  width: 100%; 
+  width: 100%;
   /* Full width underline on hover/active */
 }
 @media (max-width: 768px) {
@@ -160,14 +170,11 @@ section {
   .nav-links {
     gap: 1rem;
     display: none;
-    
   }
   .nav-links a {
     font-size: 0.9rem;
-    
   }
 }
-
 
 /* Hero Section */
 .hero-section {
@@ -178,9 +185,8 @@ section {
   justify-content: center;
   text-align: center;
   background: white; /* White background */
-/* overflow: hidden; */
+  /* overflow: hidden; */
 }
-
 
 .hero-content {
   max-width: 900px;
@@ -216,7 +222,6 @@ section {
   z-index: 2; /* Ensure name is above the sphere */
 }
 
-
 /* Gradient Box Container */
 .highlight-box {
   display: inline-block;
@@ -236,22 +241,22 @@ section {
 }
 
 .highlight-word::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   height: 3.5rem; /* Height of the gradient box */
   z-index: -1; /* Place the gradient box behind the text */
-  
 }
 
-/* Gradient for "Nikhil" */
+/* Gradient for "Dropdi" */
 .highlight-word:nth-child(1)::before {
   background: linear-gradient(
     to right,
-    rgba(255, 0, 0, 0.5) 50%, /* Red with full opacity */
-    rgba(255, 255, 255, 0) 100% /* Red with 50% opacity */
+    rgba(255, 0, 0, 0.5) 50%,
+    /* Red with full opacity */ rgba(255, 255, 255, 0) 100%
+      /* Red with 50% opacity */
   );
 }
 
@@ -259,21 +264,21 @@ section {
 .highlight-word:nth-child(2)::before {
   background: linear-gradient(
     to right,
-    rgba(0, 0, 255, 0.5) 0%, /* Blue with 50% opacity */
-    rgba(255, 255, 255, 0) 100% /* Blue with 20% opacity */
+    rgba(0, 0, 255, 0.5) 0%,
+    /* Blue with 50% opacity */ rgba(255, 255, 255, 0) 100%
+      /* Blue with 20% opacity */
   );
 }
 
-/* Gradient for "Sharma" */
+/* Gradient for "chouhan" */
 .highlight-word:nth-child(3)::before {
   background: linear-gradient(
     to right,
-    rgba(0, 255, 0, 0.32) 0%, /* Green with 20% opacity */
-    rgba(255, 255,255, 0) 100% /* Green with 0% opacity */
+    rgba(0, 255, 0, 0.32) 0%,
+    /* Green with 20% opacity */ rgba(255, 255, 255, 0) 100%
+      /* Green with 0% opacity */
   );
 }
-  
-  
 
 .hero-buttons {
   display: flex;
@@ -495,15 +500,15 @@ section {
   .projects-section {
     padding: 4rem 1rem;
   }
-  
+
   .section-title {
     font-size: 2.25rem;
   }
-  
+
   .section-subtitle {
     font-size: 1.1rem;
   }
-  
+
   .projects-grid {
     gap: 1.5rem;
     padding: 0 1rem;
@@ -514,16 +519,16 @@ section {
   .projects-grid {
     grid-template-columns: 1fr;
   }
-  
+
   .card-header {
     height: 180px;
   }
-  
+
   .project-links {
     bottom: 1rem;
     right: 1rem;
   }
-  
+
   .link-btn {
     width: 36px;
     height: 36px;
@@ -573,7 +578,7 @@ section {
 }
 
 .skill-category h3::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: 0;
   left: 0;
@@ -630,30 +635,26 @@ section {
   .skills-section {
     padding: 4rem 1rem;
   }
-  
+
   .section-title {
     font-size: 2.25rem;
     margin-bottom: 3rem;
   }
-  
+
   .skills-container {
     grid-template-columns: 1fr;
     gap: 2rem;
     padding: 0 1rem;
   }
-  
+
   .skills-grid {
     grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
     gap: 1.5rem;
   }
-  
+
   .skill-icon {
     width: 70px;
     height: 70px;
     font-size: 1.8rem;
   }
 }
-
-
-
-
