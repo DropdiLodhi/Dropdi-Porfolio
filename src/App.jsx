@@ -45,11 +45,11 @@ function App() {
     },
     {
       id: 3,
-      title: "Online Job Portal",
+      title: "Weather Forecast",
       description:
         "Real-time weather forecasting with interactive maps and historical data visualization.",
-      tags: ["React.js", "Node.js", "Tailwind CSS", "Express.js", "MongoDB"],
-      imageUrl: "/src/Images/jobportal.png",
+      tags: ["HTML", "CSS", "JavaScript"],
+      imageUrl: "/src/Images/weather.png",
     },
   ];
   const skillsData = [
