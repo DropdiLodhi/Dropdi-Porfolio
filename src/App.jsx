@@ -24,24 +24,23 @@ function App() {
       title: "Portfolio Website",
       description:
         "A full-featured online store with cart functionality, product filtering, and secure checkout.",
-      tags: ["Html", "CSS", "Javascript"],
+      tags: ["Html", "CSS", "Javascript", "React.js"],
       // imageUrl: "/src/Images/jsPortfolio.png",
       imageUrl: "/src/Images/jsPortfolio1.png",
     },
     {
       id: 2,
-      title: "Chat-Application",
+      title: "E-Commerce Website",
       description:
-        "Kanban-style productivity app with drag-and-drop functionality and team collaboration.",
+        "A modern and responsive e-commerce web application that allows users to browse products, manage a shopping cart, and complete secure authentication-based interactions.",
       tags: [
         "React.js",
-        "Node.js",
-        "Tailwind CSS",
-        "Express.js",
-        "MongoDB",
-        "Socket.IO",
+        "CSS/Tailwind CSS",
+        "JavaScript",
+        "React Router",
+        "Redux",
       ],
-      imageUrl: "/src/Images/chatapp.png",
+      imageUrl: "/src/Images/Ecommerce.png",
     },
     {
       id: 3,
