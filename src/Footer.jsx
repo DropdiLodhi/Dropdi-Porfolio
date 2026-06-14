@@ -18,14 +18,14 @@ const Footer = () => {
 
           <div className="footer-social">
             <motion.a
-              href="#"
+              href="https://github.com/DropdiLodhi"
               whileHover={{ y: -3 }}
               whileTap={{ scale: 0.95 }}
             >
               <FiGithub />
             </motion.a>
             <motion.a
-              href="#"
+              href="https://www.linkedin.com/in/dropdi-lodhi-37684025a/"
               whileHover={{ y: -3 }}
               whileTap={{ scale: 0.95 }}
             >
@@ -39,7 +39,7 @@ const Footer = () => {
               <FiTwitter />
             </motion.a>
             <motion.a
-              href="#"
+              href="mailto:lodhidropdi9343@gmail.com"
               whileHover={{ y: -3 }}
               whileTap={{ scale: 0.95 }}
             >

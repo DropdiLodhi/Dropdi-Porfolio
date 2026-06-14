@@ -108,6 +108,21 @@ section {
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }
 
+/* Hamburger Menu Button */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  color: #242424;
+  transition: color 0.3s ease;
+}
+
+.hamburger:hover {
+  color: #667eea;
+}
+
 .logo h1 {
   font-size: 1.8rem;
   font-weight: 700;
@@ -167,12 +182,38 @@ section {
   .navbar {
     padding: 1rem;
   }
-  .nav-links {
-    gap: 1rem;
-    display: none;
+  
+  /* Show hamburger button on mobile */
+  .hamburger {
+    display: block;
   }
+  
+  /* Mobile menu styles */
+  .nav-links {
+    position: fixed;
+    top: 70px;
+    right: -100%;
+    flex-direction: column;
+    background-color: white;
+    width: 100%;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+    padding: 2rem 0;
+    gap: 0;
+  }
+  
+  .nav-links.active {
+    right: 0;
+  }
+  
+  .nav-links li {
+    margin: 1rem 0;
+  }
+  
   .nav-links a {
-    font-size: 0.9rem;
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
   }
 }
 
@@ -200,6 +241,10 @@ section {
   margin-bottom: 1rem;
   line-height: 3.5rem;
   color: #333; /* Dark gray for better contrast */
+}
+
+.italic-text {
+  font-style: italic;
 }
 
 .hero-content h2 {

@@ -3,7 +3,7 @@ import SphereAnimation from "./SphereAnimation";
 import "./App.css";
 import { motion } from "framer-motion";
 
-import { FiLayout, FiEye } from "react-icons/fi";
+import { FiLayout, FiEye, FiMenu, FiX } from "react-icons/fi";
 import { FaReact, FaJs, FaGitAlt, FaPaperPlane } from "react-icons/fa";
 import { SiTypescript, SiCss3, SiTestinglibrary } from "react-icons/si";
 import { FaHtml5 } from "react-icons/fa";
@@ -18,6 +18,7 @@ import SplashCursor from "./crsr";
 import AboutMe from "./About";
 function App() {
   const [activeSection, setActiveSection] = useState("home");
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const projects = [
     {
       id: 1,
@@ -79,11 +80,24 @@ function App() {
         <div className="logo">
           <h1>Portfolio</h1>
         </div>
-        <ul className="nav-links">
+        
+        {/* Hamburger Menu Button */}
+        <button 
+          className="hamburger" 
+          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          aria-label="Toggle menu"
+        >
+          {mobileMenuOpen ? <FiX size={24} /> : <FiMenu size={24} />}
+        </button>
+
+        <ul className={`nav-links ${mobileMenuOpen ? 'active' : ''}`}>
           <li>
             <a
               href="#home"
-              onClick={() => setActiveSection("home")}
+              onClick={() => {
+                setActiveSection("home");
+                setMobileMenuOpen(false);
+              }}
               className={activeSection === "home" ? "active" : ""}
             >
               Home
@@ -92,7 +106,10 @@ function App() {
           <li>
             <a
               href="#about"
-              onClick={() => setActiveSection("about")}
+              onClick={() => {
+                setActiveSection("about");
+                setMobileMenuOpen(false);
+              }}
               className={activeSection === "about" ? "active" : ""}
             >
               About
@@ -101,7 +118,10 @@ function App() {
           <li>
             <a
               href="#skills"
-              onClick={() => setActiveSection("skills")}
+              onClick={() => {
+                setActiveSection("skills");
+                setMobileMenuOpen(false);
+              }}
               className={activeSection === "skills" ? "active" : ""}
             >
               Skills
@@ -110,7 +130,10 @@ function App() {
           <li>
             <a
               href="#projects"
-              onClick={() => setActiveSection("projects")}
+              onClick={() => {
+                setActiveSection("projects");
+                setMobileMenuOpen(false);
+              }}
               className={activeSection === "projects" ? "active" : ""}
             >
               Projects
@@ -120,7 +143,10 @@ function App() {
           <li>
             <a
               href="#contact"
-              onClick={() => setActiveSection("contact")}
+              onClick={() => {
+                setActiveSection("contact");
+                setMobileMenuOpen(false);
+              }}
               className={activeSection === "contact" ? "active" : ""}
             >
               Contact
@@ -131,7 +157,10 @@ function App() {
               href="./src/Images/resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => setActiveSection("resume")}
+              onClick={() => {
+                setActiveSection("resume");
+                setMobileMenuOpen(false);
+              }}
               className={activeSection === "resume" ? "active" : ""}
             >
               My resume
@@ -147,7 +176,7 @@ function App() {
       <section id="home" className="hero-section">
         <div className="hero-content">
           <h1>
-            Hi, I'm{" "}
+            <span className="italic-text">Hi, I'm</span>{" "}
             <span className="highlight-box">
               <span className="highlight-word">Dropdi</span>{" "}
               <span className="highlight-word">Lodhi</span>{" "}

@@ -10,14 +10,14 @@
 // const Contact = () => {
 //   const [isSubmitting, setIsSubmitting] = useState(false);
 //   const [submitStatus, setSubmitStatus] = useState(null);
-  
+
 //   const { register, handleSubmit, reset, formState: { errors } } = useForm();
 
 //   const onSubmit = async (data) => {
 //     try {
 //       setIsSubmitting(true);
 //       console.log('Form data to submit:', data);
-      
+
 //       const response = await fetch(API_URL, {
 //         method: 'POST',
 //         mode: 'no-cors',
@@ -117,7 +117,7 @@
 //               <input
 //                 type="text"
 //                 id="name"
-//                 {...register("name", { 
+//                 {...register("name", {
 //                   required: "Name is required",
 //                   minLength: {
 //                     value: 2,
@@ -151,7 +151,7 @@
 //               <textarea
 //                 id="message"
 //                 rows="5"
-//                 {...register("message", { 
+//                 {...register("message", {
 //                   required: "Message is required",
 //                   minLength: {
 //                     value: 10,
@@ -163,8 +163,8 @@
 //               {errors.message && <span className="error-message">{errors.message.message}</span>}
 //             </div>
 
-//             <button 
-//               type="submit" 
+//             <button
+//               type="submit"
 //               className="submit-btn"
 //               disabled={isSubmitting}
 //             >
@@ -183,10 +183,6 @@
 
 // export default Contact;
 
-
-
-
-
 import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { motion } from "framer-motion";
@@ -196,7 +192,7 @@ import {
   FiMapPin,
   FiSend,
   FiCheck,
-  FiX
+  FiX,
 } from "react-icons/fi";
 import "./Contact.css";
 
@@ -212,7 +208,7 @@ const Contact = () => {
     register,
     handleSubmit,
     reset,
-    formState: { errors }
+    formState: { errors },
   } = useForm();
 
   const onSubmit = async (data) => {
@@ -223,9 +219,9 @@ const Contact = () => {
         method: "POST",
         mode: "no-cors",
         headers: {
-          "Content-Type": "application/json"
+          "Content-Type": "application/json",
         },
-        body: JSON.stringify(data)
+        body: JSON.stringify(data),
       });
 
       // With no-cors, we can't read the response, so assume success
@@ -251,7 +247,8 @@ const Contact = () => {
         >
           <h2 className="section-title">Get In Touch</h2>
           <p className="section-subtitle">
-            Have a project in mind or want to connect? I'd love to hear from you.
+            Have a project in mind or want to connect? I'd love to hear from
+            you.
           </p>
         </motion.div>
 
@@ -268,8 +265,8 @@ const Contact = () => {
               </div>
               <div>
                 <h3>Email</h3>
-                <a href="mailto:chouhanbanti24@gmail.com">
-                  chouhanbanti24@gmail.com
+                <a href="mailto:lodhidropdi9343@gmail.com">
+                  lodhidropdi9343@gmail.com
                 </a>
               </div>
             </div>
@@ -280,7 +277,7 @@ const Contact = () => {
               </div>
               <div>
                 <h3>Phone</h3>
-                <a href="tel:+916266871796">+91 6266871796</a>
+                <a href="tel:+919343964737">+91 9343964737</a>
               </div>
             </div>
 
@@ -324,14 +321,12 @@ const Contact = () => {
                   required: "Name is required",
                   minLength: {
                     value: 2,
-                    message: "Name must be at least 2 characters"
-                  }
+                    message: "Name must be at least 2 characters",
+                  },
                 })}
               />
               {errors.name && (
-                <span className="error-message">
-                  {errors.name.message}
-                </span>
+                <span className="error-message">{errors.name.message}</span>
               )}
             </div>
 
@@ -344,16 +339,13 @@ const Contact = () => {
                 {...register("email", {
                   required: "Email is required",
                   pattern: {
-                    value:
-                      /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i,
-                    message: "Invalid email address"
-                  }
+                    value: /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i,
+                    message: "Invalid email address",
+                  },
                 })}
               />
               {errors.email && (
-                <span className="error-message">
-                  {errors.email.message}
-                </span>
+                <span className="error-message">{errors.email.message}</span>
               )}
             </div>
 
@@ -367,15 +359,12 @@ const Contact = () => {
                   required: "Message is required",
                   minLength: {
                     value: 10,
-                    message:
-                      "Message must be at least 10 characters"
-                  }
+                    message: "Message must be at least 10 characters",
+                  },
                 })}
               />
               {errors.message && (
-                <span className="error-message">
-                  {errors.message.message}
-                </span>
+                <span className="error-message">{errors.message.message}</span>
               )}
             </div>
 
